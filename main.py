@@ -1,16 +1,16 @@
 import random
 
 LINES = [
-    "I quit. The Pillow's Alibi: One Funny Line is officially over.",
-    "My work here is done: The Pillow's Alibi: One Funny Line failed, so I'm out.",
-    "Effective immediately: The Pillow's Alibi: One Funny Line resigns, no notice period.",
-    "The The Pillow's Alibi: One Funny Line experiment ends today. Goodbye.",
-    "One line: The Pillow's Alibi: One Funny Line didn't work. Resigned.",
-    "I'm leaving because The Pillow's Alibi: One Funny Line asked too much of me.",
-    "The Pillow's Alibi: One Funny Line can keep itself. I'm done.",
-    "Final answer on The Pillow's Alibi: One Funny Line: walk away.",
-    "Resigning from The Pillow's Alibi: One Funny Line, effective before next meeting.",
-    "The Pillow's Alibi: One Funny Line was the problem. This line is my notice.",
+    "I was on the bed the whole time. Ask the mattress.",
+    "The drool? That was the dream, not me.",
+    "I didn't move. You moved. I'm a pillow. I can't move.",
+    "Your neck pain? That's on the spine, not me.",
+    "I held your head all night. You owe me a fluff.",
+    "The crease in my case? You sat on me. Not the other way.",
+    "I'm soft by design. My alibi is structural.",
+    "Every kick you gave me, I absorbed. Forgiveness is my fill.",
+    "I was framed by the blanket. The blanket did it.",
+    "Your snoring woke me, not the other way around.",
 ]
 
 if __name__ == "__main__":
