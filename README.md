@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/linken732453239-bot/kiencx-the-pillow-s-alibi-one/rank.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/leaderboard)
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/linken732453239-bot/kiencx-the-pillow-s-alibi-one/reward.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
-The Pillow's Alibi: One Funny Line
+I was on the bed the whole time. Ask the mattress.
 
 ## Run it
 ```sh
